@@ -11,7 +11,7 @@
 Electronic components like those used on the ICY40 board are extremely susceptible to electrostatic discharge (ESD). It's a bad idea to have it laying around unprotected on the desktop. Instead I chose to 3D-print an enclosure and provide the three interfaces (USB, PMOD and LCD) with reasonable ESD-protection.
 
 <p align="center">
-  <img title="" src="https://github.com/Edgar-Conzen/ICY40/blob/main/Doc/ICY40_Case_Closed_front.jpg" alt="ICY40_Case_Closed_front" width="470">
+  <img title="ICY40_Case_Closed_front" src="https://github.com/Edgar-Conzen/ICY40/blob/main/Doc/ICY40_Case_Closed_front.jpg" width="470">
 </p>
 
 The case consists of two half shells. The bottom half contains the base board but underneath the PCB there is a 90x40x3mm stainless steel plate, covered with a thin white PVC sheet for isolation. 

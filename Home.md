@@ -6,5 +6,5 @@
   Welcome to the ICY40 wiki!
 </h1>
 
-To navigate through the pages use the side bar on the right
+To navigate the pages use the side bar on the right
 
